@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="128" viewBox="0 0 540 128" role="img" aria-labelledby="neo4j-title-dark">
+  <title id="neo4j-title-dark">Neo4j Contributions</title>
+  <g transform="translate(226, 6)">
+    <!-- Shortest-path traversal motif -->
+    <line x1="16" y1="54" x2="44" y2="24" stroke="#30363d" stroke-width="2.2" />
+    <line x1="44" y1="24" x2="72" y2="54" stroke="#30363d" stroke-width="2.2" />
+    <line x1="44" y1="68" x2="72" y2="54" stroke="#30363d" stroke-width="2.2" />
+    <line x1="16" y1="54" x2="44" y2="68" stroke="#30363d" stroke-width="2.2" />
+    <!-- Highlighted optimized shortest path -->
+    <path d="M 16 54 L 44 44 L 72 28" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="16" cy="54" r="6" fill="#0d1117" stroke="#38bdf8" stroke-width="2.4" />
+    <circle cx="44" cy="44" r="5.5" fill="#38bdf8" />
+    <circle cx="72" cy="28" r="6.5" fill="#3fb950" />
+    <circle cx="44" cy="24" r="4" fill="#8b949e" opacity="0.55" />
+    <circle cx="44" cy="68" r="4" fill="#8b949e" opacity="0.55" />
+    <circle cx="72" cy="54" r="4" fill="#8b949e" opacity="0.55" />
+  </g>
+  <text x="270" y="116" text-anchor="middle" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="33" font-weight="700" letter-spacing="-0.8">Neo4j Contributions</text>
+</svg>

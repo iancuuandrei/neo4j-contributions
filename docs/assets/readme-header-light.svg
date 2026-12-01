@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="128" viewBox="0 0 540 128" role="img" aria-labelledby="neo4j-title-light">
+  <title id="neo4j-title-light">Neo4j Contributions</title>
+  <g transform="translate(226, 6)">
+    <line x1="16" y1="54" x2="44" y2="24" stroke="#d0d7de" stroke-width="2.2" />
+    <line x1="44" y1="24" x2="72" y2="54" stroke="#d0d7de" stroke-width="2.2" />
+    <line x1="44" y1="68" x2="72" y2="54" stroke="#d0d7de" stroke-width="2.2" />
+    <line x1="16" y1="54" x2="44" y2="68" stroke="#d0d7de" stroke-width="2.2" />
+    <path d="M 16 54 L 44 44 L 72 28" fill="none" stroke="#0969da" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="16" cy="54" r="6" fill="#ffffff" stroke="#0969da" stroke-width="2.4" />
+    <circle cx="44" cy="44" r="5.5" fill="#0969da" />
+    <circle cx="72" cy="28" r="6.5" fill="#1a7f37" />
+    <circle cx="44" cy="24" r="4" fill="#59636e" opacity="0.45" />
+    <circle cx="44" cy="68" r="4" fill="#59636e" opacity="0.45" />
+    <circle cx="72" cy="54" r="4" fill="#59636e" opacity="0.45" />
+  </g>
+  <text x="270" y="116" text-anchor="middle" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="33" font-weight="700" letter-spacing="-0.8">Neo4j Contributions</text>
+</svg>

@@ -2,10 +2,10 @@
 
 ## Status
 
-**Qualified; upstream PR [neo4j/neo4j#13972](https://github.com/neo4j/neo4j/pull/13972) open against `2026.08`, fixing issue [neo4j/neo4j#13937](https://github.com/neo4j/neo4j/issues/13937).** Implementation branch:
+**Merged upstream for Neo4j `2026.10` (with maintainer modifications, from PR [neo4j/neo4j#13972](https://github.com/neo4j/neo4j/pull/13972) fixing issue [neo4j/neo4j#13937](https://github.com/neo4j/neo4j/issues/13937)).** Implementation branch:
 [`investigate/13937`](https://github.com/iancuuandrei/neo4j-contributions/tree/investigate/13937),
 independently rooted at upstream `2026.08` (`736cad02a36bb4a0d32c1064f44768339c814269`).
-Root cause confirmed end-to-end; minimal fix implemented; behavioral red/green tests green; full targeted suite matrix green; contribution published; awaiting upstream review.
+Root cause confirmed end-to-end; minimal fix implemented; behavioral red/green tests green; full targeted suite matrix green; merged upstream into `2026.10`.
 
 ## Problem
 
