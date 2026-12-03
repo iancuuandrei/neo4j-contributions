@@ -1,19 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme-header-dark.svg">
-  <img src="docs/assets/readme-header-light.svg" width="460" height="108" alt="Neo4j Contributions">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-banner-dark.png">
+  <img src="docs/assets/hero-banner-light.png" alt="Neo4j Upstream Database Engine Contributions" width="100%">
 </picture>
-
-**Upstream-Oriented Neo4j Database Engine Contributions & Graph Traversal Research**
-
-*PPBFS shortest-path acceleration, Cypher planner correctness fixes, and isolated same-SHA engine benchmarks.*
-
-[![Neo4j Upstream](https://img.shields.io/badge/Upstream-neo4j%2Fneo4j-018bff?logo=neo4j&logoColor=white)](https://github.com/neo4j/neo4j)
-[![Java & Scala](https://img.shields.io/badge/Engine-Java%20%26%20Scala-ED8B00)](docs/WORKFLOW.md)
-[![Landed in 2026.10](https://img.shields.io/badge/Neo4j%202026.10-2%20Landed-2ea44f)](#contributions)
-[![Open Upstream PRs](https://img.shields.io/badge/Upstream%20PRs-3%20Open-0969da)](#contributions)
-[![Open Issues](https://img.shields.io/badge/Research%20Proposals-2%20Issues-8250df)](#contributions)
 
 <p>
   <a href="#impact-overview"><strong>Impact</strong></a> &nbsp;&middot;&nbsp;
@@ -43,8 +33,8 @@ To keep every upstream pull request clean and independently reviewable:
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/impact-overview-dark.svg">
-    <img src="docs/assets/impact-overview-light.svg" alt="Validated Neo4j engine speedups and correctness pull requests" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/impact-overview-dark.png">
+    <img src="docs/assets/impact-overview-light.png" alt="Validated Neo4j engine speedups and correctness pull requests" width="100%">
   </picture>
 </p>
 
@@ -86,14 +76,12 @@ Machine-readable metadata for all contributions lives in [`docs/contributions/in
 
 Every performance measurement compares **one exact upstream SHA** against **that exact same SHA plus one isolated patch** on fresh JVMs. Claims progress strictly from *source-confirmed* → *experimental* → *systematically validated*, and regressions, memory trade-offs, and negative results are explicitly retained.
 
-```mermaid
-flowchart LR
-    U["upstream/neo4j<br/>Pinned Baseline SHA"] --> R["research/*<br/>Instrumentation & Benchmarks"]
-    U --> C["contrib/* · fix/*<br/>1 Clean Isolated Patch"]
-    R -.->|"validated design"| C
-    C --> PR["neo4j/neo4j<br/>Upstream PR / Issue"]
-    P["portfolio/contributions<br/>Public Docs & Case Studies (Never Upstreamed)"]
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/workflow-isolation-dark.png">
+    <img src="docs/assets/workflow-isolation-light.png" alt="Same-SHA benchmark and isolated branch workflow" width="100%">
+  </picture>
+</p>
 
 - **Benchmark methodology:** [`docs/benchmarks/ppbfs-benchmark-suite.md`](docs/benchmarks/ppbfs-benchmark-suite.md)
 - **Fork & sync workflow:** [`docs/WORKFLOW.md`](docs/WORKFLOW.md)
